@@ -4,9 +4,9 @@ One row per decision, written at the moment you decide.
 
 | # | Date | Milestone | Decision | Options considered | Evidence | What would change my mind |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 |  | M0 | Prediction target |  |  |  |
-| 2 |  | M0 | Primary user |  |  |  |
-| 3 |  | M0 | Success metric + business translation |  |  |  |
+| 1 | 2026-12-19 | M0 | Prediction target: products a customer newly adds next month (0 → 1) | Next month's holdings; new adds; any add (yes/no) | A relationship manager already sees what the customer holds, so predicting holdings tells them nothing new. "Any add" does not say what to offer. | Adds turn out too rare to learn from, or the user only needs to know whom to contact |
+| 2 | 2026-12-19 | M0 | Primary user: relationship manager, shown the top 3 products with reasons in Thai and English | Relationship manager; CRM campaign engine; customer in the app | A written reason is useful when a person reads it and judges it before acting. | The output is used for campaigns at scale, where scores matter and written reasons much less |
+| 3 | 2026-12-19 | M0 | Model metric: MAP@7. Business measure: of 1,000 customers who added a product, how many had it in their top 3, compared with popular-product recommendations | MAP@7; precision@3; recall@3 | MAP@7 allows comparison with public Kaggle results. The top-3 count is easy to explain and matches what the manager sees. Chosen before any results. | MAP@7 and the top-3 count disagree on which model is better |
 | 4 |  | M1 | Full data vs sample |  |  |  |
 | 5 |  | M2 | Train and validation months |  |  |  |
 | 6 |  | M3 | Model framing |  |  |  |
