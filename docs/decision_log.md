@@ -11,3 +11,4 @@ One row per decision, written at the moment you decide.
 | 5 |  | M2 | Train and validation months |  |  |  |
 | 6 |  | M3 | Model framing |  |  |  |
 | 7 |  | M4 | Faithfulness rule |  |  |  |
+| 8 | 2026-12-19 | M1 | Count a product add only when the customer has a row for the previous month that shows 0 | A: treat a missing previous month as 0; B: compare only when both months exist | With both months the change can be traced back and checked. In July 2015, 193,115 customers appeared for the first time, 88% of whom had joined the bank in 2014 or earlier. | A missing month is shown to reliably mean the customer held nothing |
